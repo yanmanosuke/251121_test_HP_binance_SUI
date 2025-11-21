@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SUI Price Viewer</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./main.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <header class="card__header">
+          <p class="eyebrow">リアルタイム</p>
+          <h1 class="title">SUI 価格</h1>
+        </header>
+        <div class="price-block">
+          <p class="label">現在価格 (USDT)</p>
+          <p id="price" class="price">--</p>
+        </div>
+        <div class="timestamp">
+          <p class="label">取得日時 (JST)</p>
+          <p id="timestamp" class="value">--</p>
+        </div>
+        <div class="actions">
+          <button id="refreshButton" type="button">更新</button>
+          <p id="status" class="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
